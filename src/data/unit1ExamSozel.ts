@@ -1,0 +1,786 @@
+import { QuizQuestion } from '../types/lgs';
+
+export const UNIT1_SOZEL_QUESTIONS: QuizQuestion[] = [
+  // ===================== TÜRKÇE (20 Soru — tr-1: Sözcükte ve Söz Öbeklerinde Anlam) =====================
+  {
+    id: 'u1-tr-1',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Temel',
+    stem: '“Soğuk” sözcüğü aşağıdakilerin hangisinde mecaz anlamıyla kullanılmıştır?',
+    options: [
+      'Soğuk suyu bir dikişte içince boğazı ağrıdı.',
+      'Toplantıda bize karşı oldukça soğuk davrandı.',
+      'Kışın soğuk rüzgârları pencereleri sarsıyordu.',
+      'Buzdolabındaki soğuk meyveleri masaya getirdi.',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“Soğuk davranmak” ifadesinde sıcaklık anlamı değil, ilgisiz ve mesafeli tutum anlamı bulunduğundan sözcük mecaz anlamlıdır.',
+  },
+  {
+    id: 'u1-tr-2',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Temel',
+    stem: 'Aşağıdaki cümlelerin hangisinde terim anlamlı bir sözcük kullanılmıştır?',
+    options: [
+      'Sahildeki taşları toplayıp cebine koydu.',
+      'Bu üçgenin iç açıları toplamı 180 derecedir.',
+      'Akşam yemeğinden sonra bahçede çay içtik.',
+      'Pencerenin önünde duran çiçekler çok büyüdü.',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“Üçgen” ve “açı” sözcükleri matematik bilimine özgü kavramları karşıladığı için terim anlamlıdır.',
+  },
+  {
+    id: 'u1-tr-3',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Temel',
+    stem: '“Kırmak” sözcüğü aşağıdaki cümlelerin hangisinde “birinin gönlünü incitmek” anlamında kullanılmıştır?',
+    options: [
+      'Dün yanlışlıkla mutfaktaki porselen bardağı kırdı.',
+      'Fırtına yüzünden bahçedeki yaşlı çınarın dalı kırıldı.',
+      'Söylediği sert sözlerle en yakın arkadaşını kırdı.',
+      'Cevizleri kırmak için ağır bir taş arıyordu.',
+    ],
+    correctIndex: 2,
+    explanation:
+      '“Arkadaşını kırdı” cümlesinde fiziksel parçalanma değil, üzmek ve gönlünü incitmek anlamı vardır.',
+  },
+  {
+    id: 'u1-tr-4',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Orta',
+    stem: '“Yazı yazarken sözcüklerin üzerine basa basa değil, onları yerli yerinde kullanarak etki yaratırdı.”\nBu cümledeki “yerli yerinde kullanmak” söz öbeğinin kattığı anlam aşağıdakilerden hangisidir?',
+    options: [
+      'Sözcükleri rastgele sıralamak',
+      'Sözcükleri en uygun ve doğru anlamlarıyla seçmek',
+      'Her zaman uzun ve süslü cümleler kurmak',
+      'Eski sözcükleri tamamen terk etmek',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“Yerli yerinde kullanmak”, her sözcüğü anlatıma ve bağlama en uygun biçimde seçmek anlamını taşır.',
+  },
+  {
+    id: 'u1-tr-5',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Temel',
+    stem: 'Aşağıdaki cümlelerin hangisinde altı çizili gibi değerlendirilebilecek bir eş sesli (sesteş) sözcük ÇİFTİ aynı cümlede farklı anlamlarıyla kullanılmıştır?',
+    options: [
+      'Yüzme yarışında yüz metreyi birinci bitirince yüzü güldü.',
+      'Sabah erken kalktı ve kahvaltısını sessizce yaptı.',
+      'Kitaplığındaki romanların hepsini bir ayda okudu.',
+      'Okul bahçesinde arkadaşlarıyla neşeyle koştu.',
+    ],
+    correctIndex: 0,
+    explanation:
+      '“Yüz” sözcüğü aynı cümlede hem sayı (100 metre) hem de çehre (yüzü güldü) anlamlarında sesteş olarak kullanılmıştır.',
+  },
+  {
+    id: 'u1-tr-6',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Temel',
+    stem: 'Aşağıdaki atasözlerinden hangisi “bir işi zamanında ve henüz iş işten geçmeden yapmanın önemi” anlamını taşır?',
+    options: [
+      'Damlaya damlaya göl olur.',
+      'Demir tavında dövülür.',
+      'Ayağını yorganına göre uzat.',
+      'Söz gümüşse sükût altındır.',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“Demir tavında dövülür” atasözü, her işin en elverişli zamanında ve geciktirilmeden yapılması gerektiğini vurgular.',
+  },
+  {
+    id: 'u1-tr-7',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Orta',
+    stem: '“O yazar, okuyucusuna hazır reçeteler sunmak yerine onun kendi yolunu bulmasına imkân tanır.”\nBu cümledeki “hazır reçeteler sunmak” söz öbeğiyle aşağıdakilerden hangisi kastedilmiştir?',
+    options: [
+      'Hastalıklar hakkında bilgi vermek',
+      'Kalıplaşmış, kesin çözüm önerileri vermek',
+      'Eserlerinde bolca betimleme yapmak',
+      'Tarihî olayları kronolojik anlatmak',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“Hazır reçeteler sunmak”, okuyucuyu düşünmeye yöneltmeden doğrudan kalıp çözümler vermek anlamındadır.',
+  },
+  {
+    id: 'u1-tr-8',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Temel',
+    stem: '“Külahları değişmek” deyiminin anlamı aşağıdakilerden hangisidir?',
+    options: [
+      'Bir konuda anlaşarak dost olmak',
+      'Bozuşmak, düşman olmak, kavga etmek',
+      'Kılık değiştirip gizlenmek',
+      'Büyük bir başarıya imza atmak',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“Külahları değişmek” deyimi, araları bozulmak ve kavga edecek duruma gelmek anlamında kullanılır.',
+  },
+  {
+    id: 'u1-tr-9',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Orta',
+    stem: '“Tutmak” sözcüğü aşağıdakilerin hangisinde “kira ile edinmek” anlamında kullanılmıştır?',
+    options: [
+      'Çocuğun elinden tutup karşıya geçirdi.',
+      'Bu mahallede iki odalı küçük bir ev tuttuk.',
+      'Kalecimiz son dakikadaki şutu ustaca tuttu.',
+      'Yolculuk sırasında araba beni çok tuttu.',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“Ev tuttuk” ifadesinde “tutmak” sözcüğü kiralamak anlamıyla kullanılmıştır.',
+  },
+  {
+    id: 'u1-tr-10',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Temel',
+    stem: 'Aşağıdaki sözcük çiftlerinden hangisi anlamca birbirinin karşıtı (zıddı) değildir?',
+    options: [
+      'İleri – Geri',
+      'Ucuz – Pahalı',
+      'Açık – Açık değil',
+      'Cömert – Cimri',
+    ],
+    correctIndex: 2,
+    explanation:
+      '“Açık değil” sözcüğün olumsuzudur; zıt anlamlılık olumsuzlukla kurulmaz. Açık sözcüğünün zıddı “kapalı”dır.',
+  },
+  {
+    id: 'u1-tr-11',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Orta',
+    stem: 'Aşağıdaki cümlelerin hangisinde ikileme cümleye “yaklaşık olarak, aşağı yukarı” anlamı katmıştır?',
+    options: [
+      'Kardeşimle birlikte okuldan koşa koşa geldik.',
+      'Köyden kasabaya üç beş kilometre yol vardı.',
+      'Dolapta eski püskü birkaç kazak kalmıştı.',
+      'Soruları tek tek kontrol edip kâğıdı verdi.',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“Üç beş kilometre” ikilemesi kesin olmayan, yaklaşık bir uzaklık bildirmiştir.',
+  },
+  {
+    id: 'u1-tr-12',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Orta',
+    stem: '“Bu projeyi hayata geçirirken ince eleyip sık dokuduk.” cümlesindeki deyimin anlamı aşağıdakilerden hangisidir?',
+    options: [
+      'Çok acele hareket etmek',
+      'Bir işi bütün ayrıntılarıyla ve titizlikle araştırmak',
+      'Sürekli başkalarına danışmak',
+      'Gereksiz harcamalar yapmak',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“İnce eleyip sık dokumak”, en küçük ayrıntıyı bile gözden kaçırmadan titizce incelemek demektir.',
+  },
+  {
+    id: 'u1-tr-13',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Orta',
+    stem: 'Aşağıdaki cümlelerin hangisinde “ağır” sözcüğü “değeri yüksek, pahalı” anlamında kullanılmıştır?',
+    options: [
+      'Ağır kolileri yukarı taşımak bizi yordu.',
+      'Bu antika vazo oldukça ağır bir bedelle satıldı.',
+      'Yavaş ve ağır adımlarla istasyona yürüdü.',
+      'Kışın ağır yemekler yemek sağlığı zorlar.',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“Ağır bir bedel” ifadesinde sözcük yüksek fiyat/maliyet anlamı kazanmıştır.',
+  },
+  {
+    id: 'u1-tr-14',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Temel',
+    stem: 'Aşağıdaki cümlelerin hangisinde bir sözcük somut anlamından çıkarak soyut anlam kazanmıştır?',
+    options: [
+      'Masadaki defteri çantasına yerleştirdi.',
+      'Bu işi başarmak için gerçekten yürek gerekir.',
+      'Sokaktaki kediler için kapıya süt bıraktı.',
+      'Yağmur yağarken şemsiyesini açmayı unuttu.',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“Yürek” normalde organ (somut) iken bu cümlede “cesaret” (soyut) anlamında kullanılmıştır.',
+  },
+  {
+    id: 'u1-tr-15',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Orta',
+    stem: '“Bakmak” sözcüğü aşağıdaki cümlelerin hangisinde “beslemek, geçindirmek” anlamındadır?',
+    options: [
+      'Pencereden uzun süre denize baktı.',
+      'Bu odanın pencereleri güneye bakıyor.',
+      'Yıllarca tek başına üç çocuğuna baktı.',
+      'Bu sorunun çözümüne birazdan bakarız.',
+    ],
+    correctIndex: 2,
+    explanation:
+      '“Üç çocuğuna baktı” cümlesinde geçimini sağlamak, büyütüp beslemek anlamı vardır.',
+  },
+  {
+    id: 'u1-tr-16',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Zor',
+    stem: '“Şiirlerinde hep aynı dar pencereden dünyaya bakan bir şair, okuyucusuna yeni ufuklar açamaz.”\nCümledeki “yeni ufuklar açmak” sözüyle vurgulanmak istenen aşağıdakilerden hangisidir?',
+    options: [
+      'Farklı bakış açıları ve yeni düşünceler kazandırmak',
+      'Coğrafi keşiflerle ilgili kitaplar yazmak',
+      'Okuyucuyu eski alışkanlıklarına bağlamak',
+      'Şiirde kafiye ve ölçü kurallarını kaldırmak',
+    ],
+    correctIndex: 0,
+    explanation:
+      '“Yeni ufuklar açmak”, kişinin düşünce dünyasını genişletip ona yeni bakış açıları kazandırmak demektir.',
+  },
+  {
+    id: 'u1-tr-17',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Temel',
+    stem: 'Aşağıdaki cümlelerin hangisinde yansıma sözcükten türemiş bir kelime vardır?',
+    options: [
+      'Bahçedeki kuşların ötüşmesi içimizi açtı.',
+      'Dere kenarında suyun şırıltısı duyuluyordu.',
+      'Rüzgâr esince sarı yapraklar yere döküldü.',
+      'Güneş doğarken gökyüzü kızıla boyandı.',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“Şırıltı” sözcüğü doğadaki su sesinin taklidi olan “şır” yansıma kökünden türemiştir. (Kuş sesi “ötüşme” yansıma değildir.)',
+  },
+  {
+    id: 'u1-tr-18',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Orta',
+    stem: '“Önüne geleni eleştiren, hiçbir işi beğenmeyen” biri için aşağıdaki deyimlerden hangisi uygundur?',
+    options: [
+      'Kılı kırk yarmak',
+      'Kulp takmak',
+      'Göz boyamak',
+      'Ağzını aramak',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“Kulp takmak”, bir işte veya kimsede kusur, bahane bulmak anlamında kullanılan bir deyimdir.',
+  },
+  {
+    id: 'u1-tr-19',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Orta',
+    stem: 'Aşağıdakilerin hangisinde “genelden özele” doğru bir anlam sıralaması yapılmıştır?',
+    options: [
+      'Roman – Edebiyat – Sanat – Yazınsal tür',
+      'Varlık – Canlı – Bitki – Gül',
+      'Papatya – Çiçek – Bitki – Canlı',
+      'Okul – Sınıf – Sıra – Eğitim kurumu',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Varlık en kapsamlı (genel), gül en dar (özel) kavramdır: Varlık > Canlı > Bitki > Gül.',
+  },
+  {
+    id: 'u1-tr-20',
+    subjectSlug: 'turkce',
+    unitId: 'tr-1',
+    difficulty: 'Zor',
+    stem: '“Dilin kemiği yoktur.” atasözünün vermek istediği mesaj aşağıdakilerden hangisidir?',
+    options: [
+      'İnsan konuşurken düşüncesini kolayca değiştirebilir, her türlü sözü söyleyebilir.',
+      'Konuşmak dinlemekten her zaman daha faydalıdır.',
+      'Yabancı dil öğrenmek zordur.',
+      'Beden sağlığı için düzenli konuşma egzersizi yapılmalıdır.',
+    ],
+    correctIndex: 0,
+    explanation:
+      '“Dilin kemiği yoktur”, insanın sözünün arkasında durmayıp istediği gibi konuşabileceğini, söylediği sözü kolayca çevirebileceğini anlatır.',
+  },
+
+  // ===================== İNKILAP TARİHİ (10 Soru — ink-1: Bir Kahraman Doğuyor) =====================
+  {
+    id: 'u1-ink-1',
+    subjectSlug: 'inkilap-tarihi',
+    unitId: 'ink-1',
+    difficulty: 'Temel',
+    stem: 'Fransız İhtilali’nin (1789) yaydığı hangi düşünce, çok uluslu bir yapıya sahip olan Osmanlı Devleti’ni olumsuz etkileyerek ayrılıkçı isyanlara yol açmıştır?',
+    options: [
+      'Merkantilizm',
+      'Milliyetçilik',
+      'Sömürgecilik',
+      'Skolastik düşünce',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Milliyetçilik akımı “her ulusa kendi devletini kurma” fikrini yayarak Osmanlı içindeki azınlıkların isyan etmesine zemin hazırlamıştır.',
+  },
+  {
+    id: 'u1-ink-2',
+    subjectSlug: 'inkilap-tarihi',
+    unitId: 'ink-1',
+    difficulty: 'Temel',
+    stem: 'Sanayi İnkılabı sonucunda Avrupa’da artan ham madde ve pazar ihtiyacı, Osmanlı Devleti’ni en çok hangi alanda olumsuz etkilemiştir?',
+    options: [
+      'Ekonomik bağımsızlık ve yerli üretim',
+      'Denizcilik eğitimi',
+      'Takvim ve saat birliği',
+      'Güzel sanatlar eğitimi',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Ucuz Avrupa malları ve kapitülasyonlar Osmanlı el tezgâhlarını çökertmiş, ülke açık pazar hâline gelmiştir.',
+  },
+  {
+    id: 'u1-ink-3',
+    subjectSlug: 'inkilap-tarihi',
+    unitId: 'ink-1',
+    difficulty: 'Orta',
+    stem: 'Mustafa Kemal’in çocukluk ve gençlik yıllarını geçirdiği Selanik şehrinin aşağıdaki özelliklerinden hangisi onun fikir dünyasının zenginleşmesinde doğrudan etkili olmuştur?',
+    options: [
+      'Dış dünyaya kapalı bir tarım kasabası olması',
+      'Çok uluslu yapısı, limanı ve Avrupa’daki yayınlara açık olması',
+      'Sadece askerî okullara ev sahipliği yapması',
+      'Osmanlı’nın ilk başkenti olması',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Selanik gelişmiş limanı, demir yolu bağlantıları, zengin basını ve çok kültürlü yapısıyla yeni fikirlere açık bir şehirdi.',
+  },
+  {
+    id: 'u1-ink-4',
+    subjectSlug: 'inkilap-tarihi',
+    unitId: 'ink-1',
+    difficulty: 'Temel',
+    stem: 'Mustafa Kemal’in eğitim gördüğü aşağıdaki okulların hangisinde tarih öğretmeni Kolağası Mehmet Tevfik Bey sayesinde tarih bilinci güçlenmiştir?',
+    options: [
+      'Mahalle Mektebi',
+      'Şemsi Efendi Mektebi',
+      'Manastır Askerî İdadisi',
+      'Harp Akademisi',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Manastır Askerî İdadisinde tarih öğretmeni Mehmet Tevfik Bey, Mustafa Kemal’e yeni bir tarih ufku açmıştır.',
+  },
+  {
+    id: 'u1-ink-5',
+    subjectSlug: 'inkilap-tarihi',
+    unitId: 'ink-1',
+    difficulty: 'Orta',
+    stem: '“Özgürlük, eşitlik, insan hakları ve egemenliğin millete ait olması” gibi fikirleriyle Mustafa Kemal’i etkileyen Fransız düşünür aşağıdakilerden hangisidir?',
+    options: [
+      'Jean-Jacques Rousseau',
+      'Ziya Gökalp',
+      'Namık Kemal',
+      'Tevfik Fikret',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Fransız düşünür J. J. Rousseau “toplum sözleşmesi” ve millî egemenlik anlayışıyla Mustafa Kemal’i derinden etkilemiştir.',
+  },
+  {
+    id: 'u1-ink-6',
+    subjectSlug: 'inkilap-tarihi',
+    unitId: 'ink-1',
+    difficulty: 'Temel',
+    stem: 'Mustafa Kemal’in mezun olduktan sonra kurmay yüzbaşı olarak atandığı ilk görev yeri ve burada kurduğu cemiyet hangisidir?',
+    options: [
+      'Selanik – İttihat ve Terakki',
+      'Şam – Vatan ve Hürriyet Cemiyeti',
+      'Sofya – Müdafaa-i Hukuk Cemiyeti',
+      'Trablusgarp – Hareket Ordusu',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Mustafa Kemal’in ilk görev yeri Şam (5. Ordu) olup burada arkadaşlarıyla Vatan ve Hürriyet Cemiyetini kurmuştur.',
+  },
+  {
+    id: 'u1-ink-7',
+    subjectSlug: 'inkilap-tarihi',
+    unitId: 'ink-1',
+    difficulty: 'Orta',
+    stem: '31 Mart Olayı’nı bastırmak üzere Selanik’ten İstanbul’a gelen Hareket Ordusu’nda Mustafa Kemal’in görev alması onun hangi özelliğini gösterir?',
+    options: [
+      'Meşrutiyet rejimini ve yenilikleri koruma kararlılığını',
+      'Dış politikada uzlaşmacı olduğunu',
+      'Basın yayın faaliyetlerine ilgisini',
+      'Ekonomi alanında eğitim aldığını',
+    ],
+    correctIndex: 0,
+    explanation:
+      '31 Mart Vakası meşrutiyet karşıtı bir isyandı; onu bastırmada rol alması Mustafa Kemal’in yenilikçiliğini ve demokrasi yanlısı tutumunu gösterir.',
+  },
+  {
+    id: 'u1-ink-8',
+    subjectSlug: 'inkilap-tarihi',
+    unitId: 'ink-1',
+    difficulty: 'Temel',
+    stem: 'Mustafa Kemal’in gazeteci “Şerif” kimliğiyle gizlice gidip yerli halkı İtalyanlara karşı örgütlediği savaş hangisidir?',
+    options: [
+      'I. Balkan Savaşı',
+      'Trablusgarp Savaşı',
+      'Çanakkale Savaşı',
+      'Sakarya Savaşı',
+    ],
+    correctIndex: 1,
+    explanation:
+      '1911 Trablusgarp Savaşı’nda Derne ve Tobruk’ta halkı örgütleyerek ilk askerî başarısını kazanmıştır.',
+  },
+  {
+    id: 'u1-ink-9',
+    subjectSlug: 'inkilap-tarihi',
+    unitId: 'ink-1',
+    difficulty: 'Orta',
+    stem: 'Mustafa Kemal’in Sofya’da askerî ataşe olarak görev yaparken Bulgar parlamentosunu izlemesi ve diplomatlarla görüşmesi ona en çok hangi alanda deneyim kazandırmıştır?',
+    options: [
+      'Diplomasi ve parlamenter sistem işleyişi',
+      'Denizaltı savaş taktikleri',
+      'Tarım makineleri üretimi',
+      'Arkeolojik kazı yöntemleri',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Sofya’daki ataşelik görevi ona diplomasi, yabancı temsilcilerle iletişim ve parlamento deneyimi kazandırmıştır.',
+  },
+  {
+    id: 'u1-ink-10',
+    subjectSlug: 'inkilap-tarihi',
+    unitId: 'ink-1',
+    difficulty: 'Orta',
+    stem: 'Osmanlı Devleti’nin dağılmasını önlemek amacıyla ortaya atılan ve dil, din, ırk ayrımı gözetmeksizin tüm vatandaşları eşit sayan fikir akımı hangisidir?',
+    options: [
+      'Türkçülük',
+      'İslamcılık',
+      'Osmanlıcılık',
+      'Batıcılık',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Osmanlıcılık, tüm Osmanlı tebaasını eşit vatandaş kabul ederek devleti bir arada tutmayı amaçlamıştır.',
+  },
+
+  // ===================== DİN KÜLTÜRÜ (10 Soru — din-1: Kader ve Kaza İnancı) =====================
+  {
+    id: 'u1-din-1',
+    subjectSlug: 'din-kulturu',
+    unitId: 'din-1',
+    difficulty: 'Temel',
+    stem: 'Allah’ın sonsuz ilmi ve kudretiyle evrende olacak her şeyi önceden planlayıp belirlemesine ne ad verilir?',
+    options: ['Kaza', 'Kader', 'Tevekkül', 'İrade'],
+    correctIndex: 1,
+    explanation:
+      'Kader planlama ve ölçülü takdir etme; kaza ise zamanı geldiğinde bu planın gerçekleşmesidir.',
+  },
+  {
+    id: 'u1-din-2',
+    subjectSlug: 'din-kulturu',
+    unitId: 'din-1',
+    difficulty: 'Temel',
+    stem: 'Suyun 100 °C’de kaynaması, Dünya’nın Güneş etrafında dönmesi ve yer çekimi gibi değişmez kurallar evrendeki hangi yasalar kapsamındadır?',
+    options: [
+      'Biyolojik yasalar',
+      'Toplumsal yasalar',
+      'Fiziksel yasalar',
+      'Ahlaki yasalar',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Madde ve enerjiyi ilgilendiren, deney ve gözlemle kanıtlanan yasalar fiziksel yasalardır.',
+  },
+  {
+    id: 'u1-din-3',
+    subjectSlug: 'din-kulturu',
+    unitId: 'din-1',
+    difficulty: 'Temel',
+    stem: 'Canlıların doğumu, büyümesi, solunum yapması ve üremesi gibi olaylar hangi evrensel yasaya örnektir?',
+    options: [
+      'Toplumsal yasalar',
+      'Fiziksel yasalar',
+      'Biyolojik yasalar',
+      'Hukuki yasalar',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Canlıların yapısını, gelişimini ve üremesini düzenleyen yasalar biyolojik yasalardır.',
+  },
+  {
+    id: 'u1-din-4',
+    subjectSlug: 'din-kulturu',
+    unitId: 'din-1',
+    difficulty: 'Orta',
+    stem: '“Adaletin hâkim olduğu toplumlarda huzur ve güven artar.” ifadesi evrendeki hangi yasayla doğrudan ilgilidir?',
+    options: [
+      'Fiziksel yasalar',
+      'Toplumsal yasalar',
+      'Biyolojik yasalar',
+      'Kimyasal yasalar',
+    ],
+    correctIndex: 1,
+    explanation:
+      'İnsan ilişkilerini ve toplumun huzurunu sebep-sonuç ilişkisiyle düzenleyen kurallar toplumsal yasalardır.',
+  },
+  {
+    id: 'u1-din-5',
+    subjectSlug: 'din-kulturu',
+    unitId: 'din-1',
+    difficulty: 'Temel',
+    stem: 'Aşağıdakilerden hangisi insanın kendi özgür seçimine dayanan “cüzi irade” kapsamında değerlendirilir?',
+    options: [
+      'Doğduğu anne ve babayı seçmek',
+      'Kalbinin çalışma hızını belirlemek',
+      'Sınava düzenli çalışmak veya çalışmamak',
+      'Hangi yılda doğacağını belirlemek',
+    ],
+    correctIndex: 2,
+    explanation:
+      'İnsanın çalışmak, iyilik yapmak gibi seçimleri cüzi iradeye; anne-baba, doğum yeri gibi durumlar külli iradeye bağlıdır.',
+  },
+  {
+    id: 'u1-din-6',
+    subjectSlug: 'din-kulturu',
+    unitId: 'din-1',
+    difficulty: 'Orta',
+    stem: 'Bir çiftçinin tarlasını sürüp tohumunu ektikten ve suladıktan sonra iyi bir ürün için Allah’a dua etmesi aşağıdaki kavramlardan hangisinin doğru örneğidir?',
+    options: ['Ecel', 'Tevekkül', 'Külli irade', 'Rızık'],
+    correctIndex: 1,
+    explanation:
+      'Tevekkül, gerekli tüm tedbir ve çabayı gösterdikten sonra sonucu Allah’a bırakıp O’na güvenmektir.',
+  },
+  {
+    id: 'u1-din-7',
+    subjectSlug: 'din-kulturu',
+    unitId: 'din-1',
+    difficulty: 'Temel',
+    stem: 'İslam inancına göre “insanın doğumundan ölümüne kadar geçen süre” ve “yaşamın sona erdiği an” kavramları sırasıyla hangileridir?',
+    options: [
+      'Rızık – Emek',
+      'Ömür – Ecel',
+      'Kader – Kaza',
+      'İrade – Tevekkül',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Doğumdan ölüme kadar geçen süreye “ömür”, hayatın sona erdiği vakte “ecel” denir.',
+  },
+  {
+    id: 'u1-din-8',
+    subjectSlug: 'din-kulturu',
+    unitId: 'din-1',
+    difficulty: 'Orta',
+    stem: '“İnsan için ancak çalıştığının karşılığı vardır.” (Necm suresi, 39. ayet) ayeti doğrudan hangi iki kavram arasındaki ilişkiyi vurgular?',
+    options: [
+      'Emek ve rızık / başarı',
+      'Ömür ve ecel',
+      'Sağlık ve hastalık',
+      'Doğum ve ölüm',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Bu ayet, insanın rızık ve başarı elde etmek için mutlaka emek vermesi ve çaba göstermesi gerektiğini belirtir.',
+  },
+  {
+    id: 'u1-din-9',
+    subjectSlug: 'din-kulturu',
+    unitId: 'din-1',
+    difficulty: 'Orta',
+    stem: 'Ayetel Kürsi’de yer alan aşağıdaki ifadelerden hangisi Allah’ın her şeyi bilen ve gözeten olduğunu vurgular?',
+    options: [
+      '“O, gökleri ve yeri koruyup gözetmekten yorulmaz; O, yücedir, büyüktür.”',
+      '“Her canlı ölümü tadacaktır.”',
+      '“Andolsun zamana ki insan ziyandadır.”',
+      '“De ki: O, Allah birdir.”',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Ayetel Kürsi, Bakara suresi 255. ayettir; Allah’ın ilmini, kudretini ve kâinatı gözetip korumasını anlatır.',
+  },
+  {
+    id: 'u1-din-10',
+    subjectSlug: 'din-kulturu',
+    unitId: 'din-1',
+    difficulty: 'Temel',
+    stem: 'Firavun’un zulmüne karşı tevhit mücadelesi veren ve İsrailoğullarını Mısır’dan çıkaran peygamber kimdir?',
+    options: ['Hz. İbrahim', 'Hz. Musa', 'Hz. Yusuf', 'Hz. Yunus'],
+    correctIndex: 1,
+    explanation:
+      'Kader ve Kaza ünitesinde anlatılan Hz. Musa, kardeşi Hz. Harun ile birlikte Firavun’u hak dinine davet etmiştir.',
+  },
+
+  // ===================== İNGİLİZCE (10 Soru — ing-1: Unit 1 Friendship) =====================
+  {
+    id: 'u1-ing-1',
+    subjectSlug: 'ingilizce',
+    unitId: 'ing-1',
+    difficulty: 'Temel',
+    stem: 'Selin: “I always trust Zeynep because she never tells my secrets to anyone.”\nWhich personality trait describes Zeynep?',
+    options: ['Selfish', 'Reliable', 'Stubborn', 'Sneaky'],
+    correctIndex: 1,
+    explanation:
+      'Someone who keeps secrets and can be trusted is “reliable” (güvenilir).',
+  },
+  {
+    id: 'u1-ing-2',
+    subjectSlug: 'ingilizce',
+    unitId: 'ing-1',
+    difficulty: 'Temel',
+    stem: 'Emre: “Would you like to come to my slumber party tonight?”\nKaan: “___________, I have to finish my science project.”',
+    options: [
+      'Sure, that sounds awesome',
+      'I’d love to, but I can’t',
+      'Of course, what time is it?',
+      'Yeah, why not?',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Giving an excuse (“I have to finish my science project”) requires a polite refusal: “I’d love to, but I can’t.”',
+  },
+  {
+    id: 'u1-ing-3',
+    subjectSlug: 'ingilizce',
+    unitId: 'ing-1',
+    difficulty: 'Temel',
+    stem: 'Which sentence is an ACCEPTING expression for an invitation?',
+    options: [
+      'Sorry, I’m busy then.',
+      'I’m afraid I can’t make it.',
+      'Sounds great! I’ll definitely be there.',
+      'Thanks, maybe next time.',
+    ],
+    correctIndex: 2,
+    explanation:
+      '“Sounds great! I’ll definitely be there.” accepts the invitation enthusiastically.',
+  },
+  {
+    id: 'u1-ing-4',
+    subjectSlug: 'ingilizce',
+    unitId: 'ing-1',
+    difficulty: 'Orta',
+    stem: '“True friends always back each other up in difficult times.”\nWhat does “back someone up” mean?',
+    options: [
+      'Leave someone alone',
+      'Support and help someone',
+      'Argue with someone',
+      'Tell lies to someone',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“Back someone up” means to support and stand by your friend when they need help.',
+  },
+  {
+    id: 'u1-ing-5',
+    subjectSlug: 'ingilizce',
+    unitId: 'ing-1',
+    difficulty: 'Temel',
+    stem: 'Arda: “Are you doing anything on Sunday afternoon?”\nMert: “No, not at all. Why?”\nArda: “Shall we go bowling at the shopping mall?”\nMert: “___________”\nWhich response shows Mert REFUSES with a reason?',
+    options: [
+      'Cool! Let’s meet at two.',
+      'I’d love to, thank you.',
+      'Sorry, my cousins are visiting us.',
+      'Count me in!',
+    ],
+    correctIndex: 2,
+    explanation:
+      '“Sorry, my cousins are visiting us.” refuses politely and gives an excuse.',
+  },
+  {
+    id: 'u1-ing-6',
+    subjectSlug: 'ingilizce',
+    unitId: 'ing-1',
+    difficulty: 'Orta',
+    stem: 'Read the invitation note:\n“Hi friends! We’re organizing a class reunion on Saturday, May 18 at Green Cafe. It starts at 14:00. Please let me know by Thursday! – Deniz”\nWhich question CANNOT be answered using the note?',
+    options: [
+      'When is the event?',
+      'Where will the reunion take place?',
+      'Who is the sender of the invitation?',
+      'How much is the entrance fee?',
+    ],
+    correctIndex: 3,
+    explanation:
+      'The date, place, and sender are given, but the entrance fee is not mentioned in the note.',
+  },
+  {
+    id: 'u1-ing-7',
+    subjectSlug: 'ingilizce',
+    unitId: 'ing-1',
+    difficulty: 'Temel',
+    stem: 'Which word is a NEGATIVE personality trait?',
+    options: ['Generous', 'Honest', 'Mean', 'Loyal'],
+    correctIndex: 2,
+    explanation:
+      '“Mean” (cimri / kaba) is negative, whereas generous, honest, and loyal are positive traits.',
+  },
+  {
+    id: 'u1-ing-8',
+    subjectSlug: 'ingilizce',
+    unitId: 'ing-1',
+    difficulty: 'Orta',
+    stem: '“Ece and I have a lot in common. We both love cycling, camping, and reading sci-fi books.”\nThis means Ece and the speaker ___________ .',
+    options: [
+      'often argue about hobbies',
+      'share many similar interests',
+      'never spend time together',
+      'live in different countries',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“Have a lot in common” means sharing many similar tastes, interests, or hobbies.',
+  },
+  {
+    id: 'u1-ing-9',
+    subjectSlug: 'ingilizce',
+    unitId: 'ing-1',
+    difficulty: 'Temel',
+    stem: 'Which sentence is used to INVITE a friend to a movie?',
+    options: [
+      'I’m sorry I missed your call.',
+      'How about watching a thriller movie tonight?',
+      'He never changes his mind.',
+      'She is always laid-back and calm.',
+    ],
+    correctIndex: 1,
+    explanation:
+      '“How about + V-ing?” is a common structure for making invitations and suggestions.',
+  },
+  {
+    id: 'u1-ing-10',
+    subjectSlug: 'ingilizce',
+    unitId: 'ing-1',
+    difficulty: 'Orta',
+    stem: 'Ali: “What is your buddy like?”\nBora: “___________”\nChoose the best answer.',
+    options: [
+      'He likes playing chess and swimming.',
+      'He is tall with brown eyes.',
+      'He is supportive, understanding, and caring.',
+      'He lives near the central park.',
+    ],
+    correctIndex: 2,
+    explanation:
+      '“What is he like?” asks about personality traits, so “supportive, understanding, and caring” is the correct answer.',
+  },
+];

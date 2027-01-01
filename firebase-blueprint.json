@@ -1,0 +1,154 @@
+{
+  "entities": {
+    "StudentProfile": {
+      "title": "StudentProfile",
+      "description": "Öğrencinin sıralamada görünen kullanıcı adı ve hedef puan profili (e-posta gibi kişisel veriler içermez).",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth kullanıcı kimliği.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "username": {
+          "type": "string",
+          "description": "Sıralama tablosunda görünecek öğrenci kullanıcı adı.",
+          "minLength": 3,
+          "maxLength": 24,
+          "pattern": "^[a-zA-Z0-9çÇğĞıİöÖşŞüÜ_\\- ]+$"
+        },
+        "targetScore": {
+          "type": "number",
+          "description": "Öğrencinin hedef LGS puanı (100-500)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Sunucu tarafından atanan oluşturma zamanı."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Sunucu tarafından atanan son güncelleme zamanı."
+        }
+      },
+      "required": ["uid", "username", "targetScore", "createdAt", "updatedAt"]
+    },
+    "ExamResult": {
+      "title": "ExamResult",
+      "description": "Genel deneme sınavlarına ait ortak sıralama sonucu (kişisel iletişim bilgisi içermez).",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Sonucu gönderen öğrencinin Firebase Auth UID değeri.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "username": {
+          "type": "string",
+          "description": "Sıralama tablosunda gösterilecek kullanıcı adı.",
+          "minLength": 3,
+          "maxLength": 24,
+          "pattern": "^[a-zA-Z0-9çÇğĞıİöÖşŞüÜ_\\- ]+$"
+        },
+        "examMode": {
+          "type": "string",
+          "description": "Genel deneme türü.",
+          "enum": ["aralik-genel-1", "genel-unite-1", "karma-tum", "yeni-nesil-1-2", "yeni-nesil-7-sinif"]
+        },
+        "examTitle": {
+          "type": "string",
+          "description": "Deneme sınavı başlığı.",
+          "minLength": 3,
+          "maxLength": 80
+        },
+        "score": {
+          "type": "number",
+          "description": "LGS katsayılı tahmini yerleştirme puanı (100-500)."
+        },
+        "totalNet": {
+          "type": "number",
+          "description": "Toplam net sayısı (0-90)."
+        },
+        "correct": {
+          "type": "number",
+          "description": "Doğru sayısı (0-90)."
+        },
+        "wrong": {
+          "type": "number",
+          "description": "Yanlış sayısı (0-90)."
+        },
+        "blank": {
+          "type": "number",
+          "description": "Boş sayısı (0-90)."
+        },
+        "durationSeconds": {
+          "type": "number",
+          "description": "Sınav çözüm süresi (saniye)."
+        },
+        "turkceNet": {
+          "type": "number",
+          "description": "Türkçe neti."
+        },
+        "matematikNet": {
+          "type": "number",
+          "description": "Matematik neti."
+        },
+        "fenNet": {
+          "type": "number",
+          "description": "Fen Bilimleri neti."
+        },
+        "inkilapNet": {
+          "type": "number",
+          "description": "İnkılap Tarihi neti."
+        },
+        "dinNet": {
+          "type": "number",
+          "description": "Din Kültürü neti."
+        },
+        "ingilizceNet": {
+          "type": "number",
+          "description": "İngilizce neti."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Sunucu tarafından atanan sınav gönderim zamanı."
+        }
+      },
+      "required": [
+        "userId",
+        "username",
+        "examMode",
+        "examTitle",
+        "score",
+        "totalNet",
+        "correct",
+        "wrong",
+        "blank",
+        "durationSeconds",
+        "turkceNet",
+        "matematikNet",
+        "fenNet",
+        "inkilapNet",
+        "dinNet",
+        "ingilizceNet",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/student_profiles/{userId}": {
+      "schema": { "$ref": "#/entities/StudentProfile" },
+      "description": "Her öğrencinin yalnızca kendisinin okuyup güncelleyebildiği kullanıcı adı ve hedef puan profili."
+    },
+    "/exam_results/{resultId}": {
+      "schema": { "$ref": "#/entities/ExamResult" },
+      "description": "Genel deneme sınavlarına ait ortak sıralama sonuçları."
+    }
+  }
+}

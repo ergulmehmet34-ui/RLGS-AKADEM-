@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "name": "RLGS Akademi — LGS Tüm Dersler Eğitim Platformu",
+  "short_name": "RLGS Akademi",
+  "description": "8. sınıf LGS tüm dersler konu anlatımı, deneme sınavları, puan hesaplama, hata defteri, günlük soru serisi ve arkadaş düellosu.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "tr",
+  "dir": "ltr",
+  "theme_color": "#0F2D59",
+  "background_color": "#F9F8F6",
+  "categories": ["education"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

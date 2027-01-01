@@ -1,0 +1,6 @@
+{
+  "name": "RLGS Akademi",
+  "description": "LGS'ye hazırlanan 8. sınıf öğrencileri için tüm derslerde konu anlatımları, etkileşimli testler, denemeler, puan hesaplama ve çalışma planı platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
